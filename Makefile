@@ -17,7 +17,7 @@ SRC_FILE = ft_print_char.c ft_print_str.c \
 			ft_print_unsigned.c ft_print_pointer.c
 
 OBJS = $(SRC_FILE:.c=.o)
-HEADER = ft_print.h
+HEADER = ft_printf.h
 LIBC = ar rcs
 CC = cc
 RM = rm -rf
@@ -38,3 +38,4 @@ fclean: clean
 	$(RM) $(NAME)
 
 re: fclean all
+.PHONY: all clean fclean re
